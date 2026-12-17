@@ -23,4 +23,4 @@ Mostly Python, with a modern toolchain: `uv`, `ruff`, `ty`, `pytest`, Docker.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/eric-clerc) · [Email](mailto:eric.clerc160@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/eric-clerc)
